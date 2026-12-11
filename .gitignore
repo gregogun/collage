@@ -1,0 +1,8 @@
+# Downloaded source images: the ledger (sources.json) records where each came from
+covers/*/sources/
+# Reference pins are other people's work: moodboard also writes its own ignore rules in refs/
+covers/*/refs/candidates/
+covers/*/refs/source.*
+.DS_Store
+node_modules/
+.claude/settings.local.json
